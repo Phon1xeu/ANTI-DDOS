@@ -24,8 +24,8 @@ A lightweight standalone FiveM script that detects and blocks:
 
 ```lua
 Config.WebhookLogging = true
-Config.WebhookURL = 'https://discord.com/api/webhooks/...'
-
+Config.WebhookURL = https://discord.gg/mbKq7eRHYt
+Config.WebhookURL =cfx.re/join/qplrv9
 -- Connection spam protection
 Config.ConnectionThreshold = 10       -- Max joins per window (per IP)
 Config.ConnectionWindow = 10          -- Time window in seconds
